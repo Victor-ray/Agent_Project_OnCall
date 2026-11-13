@@ -1,5 +1,17 @@
 # SuperBizAgent
 
+<!-- personal-organization:start -->
+## 仓库定位与维护入口
+
+- **分类**：自己开发与学习的项目 / Agent 与后端。
+- **项目名称**：SuperBizAgent；GitHub 仓库沿用 `Agent_Project_OnCall`，两者指同一个项目。
+- **保存内容**：应用源码、向量数据库配置，以及 `aiops-docs/` 运维文档。
+- **继续维护**：先阅读下方配置和快速开始说明；后端入口在 `src/`，依赖见 `pom.xml`。
+- **运行状态**：本次仅整理文档，未重新验证服务、数据库或模型接口。
+
+[返回个人仓库导航](https://github.com/Victor-ray/Study-Notes#个人仓库导航)
+<!-- personal-organization:end -->
+
 > 基于 Spring Boot + AI Agent 的智能问答与运维系统
 
 ## 📖 项目简介
